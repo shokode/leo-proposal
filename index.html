@@ -855,7 +855,7 @@
         <div class="price-benchmark">
           <p class="price-benchmark__label">Hva dette normalt koster</p>
           <div class="price-benchmark__row"><span>Webbyrå</span><span>40 000–80 000 kr</span></div>
-          <div class="price-benchmark__row"><span>Frilanser (uten CMS)</span><span>20 000–35 000 kr</span></div>
+          <div class="price-benchmark__row"><span>Frilanser (uten redigeringsverktøy)</span><span>20 000–35 000 kr</span></div>
         </div>
         <details class="roles-accordion">
           <summary><span>Hvorfor koster dette vanligvis så mye?</span><span class="roles-accordion__icon">+</span>
@@ -928,7 +928,7 @@
     <!-- Plan C: Rebuild with CMS (formerly D) -->
     <div class="section" id="planC">
       <button class="btn-back" onclick="go('diagnosis')">← Tilbake</button>
-      <div class="tag">Plan C · Anbefaling: Ny nettside med CMS</div>
+      <div class="tag">Plan C · Anbefaling: Ny nettside der du kan oppdatere selv</div>
       <h2>Jeg bygger en ny nettside der du kan oppdatere selv</h2>
       <p>Du slipper Lovable-abonnementet og kan oppdatere tekst og bilder på egenhånd via et enkelt grensesnitt. Ingen
         koding nødvendig.</p>
@@ -937,7 +937,7 @@
         <div class="price-benchmark">
           <p class="price-benchmark__label">Hva dette normalt koster</p>
           <div class="price-benchmark__row"><span>Webbyrå</span><span>40 000–80 000 kr</span></div>
-          <div class="price-benchmark__row"><span>Frilanser (med CMS)</span><span>25 000–40 000 kr</span></div>
+          <div class="price-benchmark__row"><span>Frilanser (med redigeringsverktøy)</span><span>25 000–40 000 kr</span></div>
         </div>
         <details class="roles-accordion">
           <summary><span>Hvorfor koster dette vanligvis så mye?</span><span class="roles-accordion__icon">+</span>
@@ -1001,7 +1001,7 @@
         </div>
       </div>
       <div class="contact-card">
-        <div class="tag">Plan C · Anbefaling: Ny nettside med CMS</div>
+        <div class="tag">Plan C · Anbefaling: Ny nettside der du kan oppdatere selv</div>
         <p class="contact-card__text">Er du nysgjerrig? Send meg gjerne en e-post, bare nevn at det ble
           <strong>Plan C</strong>, så vet jeg hva du valgte:
         </p>
@@ -1039,7 +1039,7 @@
       { icon: '🔍', name: 'UX-research og informasjonsdesign', desc: 'Analyse, brukerreise, seksjonsstruktur', rate: '800–1 200 kr/t' },
       { icon: '🎨', name: 'UI-design og visuell identitet', desc: 'Fargepalett, typografi, prototype', rate: '700–1 100 kr/t' },
       { icon: '💻', name: 'lager siden fra bunnen av med kode', desc: 'den blir rask, oversiktlig og fungerer på alle skjermstørrelser.', rate: '700–1 000 kr/t' },
-      { icon: '🗂️', name: 'CMS-oppsett', desc: 'Innholdsadministrasjon slik at du kan oppdatere selv', rate: '600–900 kr/t' },
+      { icon: '🗂️', name: 'Redigeringsverktøy', desc: 'Du kan endre tekst og bilder selv, uten koding', rate: '600–900 kr/t' },
       { icon: '🌐', name: 'Siden vises når noen søker deg opp', desc: 'Infrastruktur og domeneoppsett：GitHub, Cloudflare Pages, DNS, SSL', rate: '500–800 kr/t' }
     ];
 
@@ -1048,7 +1048,7 @@
       if (!el) return;
       var html = '';
       rolesList.forEach(function (r) {
-        if (!withCms && r.name === 'CMS-oppsett') return;
+        if (!withCms && r.name === 'Redigeringsverktøy') return;
         html += '<div class="role-card"><div class="role-left"><div class="role-icon">' + r.icon + '</div><div><div class="role-name">' + r.name + '</div><div class="role-desc">' + r.desc + '</div></div></div><div class="role-rate">' + r.rate + '</div></div>';
       });
       el.innerHTML = html;
