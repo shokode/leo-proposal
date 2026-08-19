@@ -484,6 +484,19 @@
       font-size: 38px;
       color: var(--green);
       line-height: 1;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 420px) {
+      .price-offer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+
+      .price-offer>span:last-child {
+        font-size: 30px;
+      }
     }
 
     .price-normal:only-child,
