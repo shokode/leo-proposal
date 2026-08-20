@@ -504,6 +504,18 @@
       border-bottom: none;
     }
 
+    .savings-callout {
+      text-align: center;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--green);
+      background: var(--green-light);
+      border: 1.5px dashed var(--green-tint);
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin: 12px 0 0;
+    }
+
     .price-offer__label {
       display: flex;
       flex-direction: column;
@@ -672,7 +684,7 @@
         <button class="btn" data-q2="google" onclick="toggleQ2('google', this)"><span>Google og nettsøk</span><span
             class="check">✓</span></button>
         <button class="btn" data-q2="social" onclick="toggleQ2('social', this)"><span>Via sosiale medier (Instagram,
-            LinkedIn
+            LinkedIn, Face book
             osv.)</span><span class="check">✓</span></button>
         <button class="btn" data-q2="referral" onclick="toggleQ2('referral', this)"><span>Anbefalinger og muntlig
             rykte</span><span class="check">✓</span></button>
@@ -855,7 +867,8 @@
         <div class="price-benchmark">
           <p class="price-benchmark__label">Hva dette normalt koster</p>
           <div class="price-benchmark__row"><span>Webbyrå</span><span>40 000–80 000 kr</span></div>
-          <div class="price-benchmark__row"><span>Frilanser (uten redigeringsverktøy)</span><span>20 000–35 000 kr</span></div>
+          <div class="price-benchmark__row"><span>Frilanser (uten redigeringsverktøy)</span><span>20 000–35 000
+              kr</span></div>
         </div>
         <details class="roles-accordion">
           <summary><span>Hvorfor koster dette vanligvis så mye?</span><span class="roles-accordion__icon">+</span>
@@ -937,7 +950,8 @@
         <div class="price-benchmark">
           <p class="price-benchmark__label">Hva dette normalt koster</p>
           <div class="price-benchmark__row"><span>Webbyrå</span><span>40 000–80 000 kr</span></div>
-          <div class="price-benchmark__row"><span>Frilanser (med redigeringsverktøy)</span><span>25 000–40 000 kr</span></div>
+          <div class="price-benchmark__row"><span>Frilanser (med redigeringsverktøy)</span><span>25 000–40 000 kr</span>
+          </div>
         </div>
         <details class="roles-accordion">
           <summary><span>Hvorfor koster dette vanligvis så mye?</span><span class="roles-accordion__icon">+</span>
@@ -959,6 +973,7 @@
           <span>8 000 kr</span>
         </div>
       </div>
+      <p class="savings-callout">🎉 Ca. 80 % billigere enn et webbyrå (40 000–80 000 kr)</p>
       <div class="price-note">
         <ul>
           <li>Etter lanseringen er nettsiden fullt og helt din. Det er ingen abonnement eller andre løpende kostnader.
